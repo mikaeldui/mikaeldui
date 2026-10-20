@@ -31,8 +31,7 @@
 - Matrix: [@mikaeldui:bolinder.uk](https://matrix.to/#/@mikaeldui:bolinder.uk)
 
 
-### Affiliate links:
-- Proton Mail: https://pr.tn/ref/3C6PHPZSN1XG
+### Affiliate links
 - Niagara Launcher: https://get.niagaralauncher.app/GJO1SN
 - Vultr: https://www.vultr.com/?ref=8303894
 
